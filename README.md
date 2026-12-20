@@ -1,5 +1,7 @@
 # Sharp Growth and Outlier-Robust Local Recovery in $`\ell_1`$ Max-Linear Regression
 
+[![Lean CI](https://github.com/Vesaluna/sharp-growth-max-linear-regression/actions/workflows/lean.yml/badge.svg)](https://github.com/Vesaluna/sharp-growth-max-linear-regression/actions/workflows/lean.yml)
+
 > **Status:** **Standalone Research Preprint (AI-assisted). Not peer-reviewed.** Core statistical theorems are machine-checked in Lean 4, while pen-and-paper proofs and Lean-to-LaTeX correspondence have **not** yet undergone independent review by a human mathematician.
 
 **Author:** Haixin Huang (Independent Researcher, Naples, Italy)  
